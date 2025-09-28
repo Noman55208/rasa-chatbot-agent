@@ -1,0 +1,14 @@
+version: "3.1"
+
+stories:
+- story: greet and ask about python
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_python_definition
+    - action: utter_python_definition
+
+- story: user asks about loops
+  steps:
+    - intent: ask_python_loops
+    - action: utter_python_loops

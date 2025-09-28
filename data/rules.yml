@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+- rule: Greet user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Answer Python version
+  steps:
+    - intent: ask_python_version
+    - action: utter_python_version
+
+- rule: Answer Python definition
+  steps:
+    - intent: ask_python_definition
+    - action: utter_python_definition
+
+- rule: Answer Python datatypes
+  steps:
+    - intent: ask_python_datatypes
+    - action: utter_python_datatypes
+
+- rule: Answer Python loops
+  steps:
+    - intent: ask_python_loops
+    - action: utter_python_loops
+
+- rule: Answer Python functions
+  steps:
+    - intent: ask_python_functions
+    - action: utter_python_functions

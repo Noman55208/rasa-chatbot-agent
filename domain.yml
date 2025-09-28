@@ -1,0 +1,30 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_python_version
+  - ask_python_definition
+  - ask_python_datatypes
+  - ask_python_loops
+  - ask_python_functions
+
+responses:
+  utter_greet:
+    - text: "Hello! I can answer your questions about Python programming."
+  utter_goodbye:
+    - text: "Goodbye 👋. Keep coding in Python!"
+  utter_python_version:
+    - text: "The latest stable version of Python is 3.11 (but you should check python.org for updates)."
+  utter_python_definition:
+    - text: "Python is a high-level, interpreted programming language known for readability and versatility."
+  utter_python_datatypes:
+    - text: "Python has built-in data types such as int, float, str, bool, list, tuple, set, and dict."
+  utter_python_loops:
+    - text: "Python supports loops: `for` loops for iteration and `while` loops for repeating until a condition is met."
+  utter_python_functions:
+    - text: "Functions in Python are defined with the `def` keyword. Example:\n```python\ndef greet(name):\n    return f'Hello {name}'```"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

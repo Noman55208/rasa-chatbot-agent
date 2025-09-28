@@ -1,0 +1,52 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - hey
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - talk to you soon
+
+- intent: ask_python_version
+  examples: |
+    - what is the latest python version?
+    - which python version is current?
+    - tell me about python versions
+    - what python version should I use?
+
+- intent: ask_python_definition
+  examples: |
+    - what is python?
+    - define python
+    - tell me about python language
+    - explain python programming
+
+- intent: ask_python_datatypes
+  examples: |
+    - what are data types in python?
+    - tell me python data types
+    - explain int, float, string in python
+    - list python datatypes
+
+- intent: ask_python_loops
+  examples: |
+    - explain loops in python
+    - what are for and while loops in python?
+    - how to write a loop in python?
+    - looping in python
+
+- intent: ask_python_functions
+  examples: |
+    - how to define a function in python?
+    - tell me about python functions
+    - what is def in python?
+    - write a function example
